@@ -1,0 +1,9 @@
+{
+  "name": "checkaeo-agent",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  // Leave ORIGIN empty when the Worker runs on your domain's route.
+  // To try it first on workers.dev, set it to your site, e.g. "https://example.com".
+  "vars": { "ORIGIN": "" },
+  "observability": { "enabled": true }
+}

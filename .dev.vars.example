@@ -1,0 +1,3 @@
+# Optional. CheckAEO API key from Dashboard → your site → Agent traffic.
+# With it, your dashboard shows which AI agents read which pages. Counts only.
+CHECKAEO_KEY=

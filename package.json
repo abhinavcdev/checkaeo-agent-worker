@@ -1,0 +1,8 @@
+{
+  "name": "checkaeo-agent-worker",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
+  "dependencies": { "@checkaeo/agent": "^0.2.0" },
+  "devDependencies": { "wrangler": "^4" }
+}
